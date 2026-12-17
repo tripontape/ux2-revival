@@ -1,0 +1,20 @@
+#include <windows.h>
+200 DIALOGEX 0,0,336,185
+STYLE DS_SETFONT|DS_MODALFRAME|WS_CAPTION|WS_SYSMENU|WS_POPUP|WS_MINIMIZEBOX
+CAPTION "UX2 Revival | Windows Audio"
+FONT 9,"Segoe UI"
+BEGIN
+ LTEXT "Opening UX2...",201,12,10,312,17
+ GROUPBOX "Shared audio", -1,10,30,316,85
+ LTEXT "Playback    /    UX2 Revival",205,20,47,151,13
+ LTEXT "Waiting",202,170,47,148,13
+ LTEXT "Recording  /    UX2 Revival",206,20,68,151,13
+ LTEXT "Waiting",203,170,68,148,13
+ LTEXT "ASIO    /    UX2 Revival", -1,20,89,151,13
+ LTEXT "Waiting",204,170,89,148,13
+ LTEXT "Select the devices above in Windows and your DAW. Closing this window keeps audio running in the system tray.",-1,13,121,309,27
+ PUSHBUTTON "Windows Sound",208,11,155,83,19
+ PUSHBUTTON "UX2 Settings",209,99,155,74,19
+ PUSHBUTTON "Hide",IDCANCEL,199,155,54,19
+ PUSHBUTTON "Stop audio",210,258,155,68,19
+END

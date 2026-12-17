@@ -1,0 +1,7 @@
+Release 0.7.0 build 6. Clean LLVM-MinGW build from the 0.7.0 preview 5 source snapshot.
+Source comparison in ASIO: changes limited to BufferPanel.rc, UX2.iss and UX2Check.cpp. Same installer AppId, ASIO CLSID, slot selection and settings layout.
+Panel 36/36. WinMM x64 DLL direct loop 20/20. MIDI modes, CC, note, 98 audio thresholds and VU curve passed.
+QueueTest simulated 48000/48000 and 44100/48000. No silent frames. Existing Windows 11 MIDI IN and OUT opened successfully.
+32 synthetic Inno checks in disposable HKCU keys with consent and inventory simulated. Includes re-registration, rollback, occupied numbered slots and third-party preservation.
+Reason 13 footswitches to DAW and VU/CLIP from DAW confirmed by user on preview 5. No live upgrade, physical audio retest or commercial DAW rerun on build 6.
+18 user binaries verified for signed content and SHA256 PE digest. Trust chain not established. No kernel module included.

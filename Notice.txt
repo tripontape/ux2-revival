@@ -1,0 +1,7 @@
+UX2 Revival 0.7.0 | TonePort UX2 4142 | Windows 10/11 x64
+
+Закройте DAW и панель UX2. Для обновления нажмите Stop audio в UX2 Windows Audio и завершите UX2Init.exe. Если карта уже работает через WinUSB, оставьте замену USB-драйвера выключенной.
+
+Для браузера и плееров нужен VB-CABLE. Выберите CABLE Input в Windows. Для работы только с ASIO и MIDI кабель не требуется. Пакет подписан локальным тестовым сертификатом. Неподписанный драйвер ядра не устанавливается.
+
+Close your DAW and UX2 Settings. Before updating, select Stop audio in UX2 Windows Audio and exit UX2Init.exe. Keep the USB binding unchanged if WinUSB works. Windows playback uses VB-CABLE and CABLE Input. ASIO and MIDI can run without VB-CABLE. Local test signature only. No unsigned kernel driver is installed.

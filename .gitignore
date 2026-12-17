@@ -1,0 +1,18 @@
+/ASIO/build/
+/ASIO/staging/
+/WDM/obj/
+/kits/
+*.exe
+*.dll
+*.obj
+*.sys
+*.cat
+*.zip
+*.pdb
+*.log
+*.pfx
+*.pem
+*.key
+.env*
+[Tt]est[ _][Mm]aterials/
+.vs/
